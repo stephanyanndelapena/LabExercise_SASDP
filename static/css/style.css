@@ -1,0 +1,55 @@
+/* simple centered layout and button styles */
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #f2f6fb;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(20, 40, 80, 0.08);
+  text-align: center;
+}
+
+.headline {
+  color: #0b4f6c;
+  margin-bottom: 10px;
+}
+
+.intro {
+  color: #334155;
+  margin-bottom: 20px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 18px;
+  background: #0b8599;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #0a6f80;
+}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Welcome{% endblock %}
+{% block content %}
+  <div class="card">
+    <h1 class="headline">Welcome to Our Site</h1>
+    <p class="intro">Website created by SASDP</p>
+
+    <div class="nav-buttons">
+      <a class="btn" href="{% url 'login' %}">Login</a>
+      <a class="btn" href="{% url 'about' %}">About Us</a>
+      <a class="btn" href="{% url 'contact' %}">Contact Us</a>
+    </div>
+  </div>
+{% endblock %}
